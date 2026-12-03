@@ -1,0 +1,6 @@
+{
+  "name": "Maestiq — Interactive Rail Apparel Store",
+  "description": "Contemporary essentials storefront featuring an interactive 3D clothing rail, heavyweight jersey, lambswool knitwear, and fleece.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
